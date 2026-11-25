@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Wereldgroet")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20843efd38061f01a6d917a9599963a2efee1c11")]
 [assembly: System.Reflection.AssemblyProductAttribute("Wereldgroet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Wereldgroet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

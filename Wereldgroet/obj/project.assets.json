@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/finnelie/Desktop/School/Create/Wereldgroet/Wereldgroet/Wereldgroet.csproj",
+      "projectUniqueName": "/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/Wereldgroet.csproj",
       "projectName": "Wereldgroet",
-      "projectPath": "/Users/finnelie/Desktop/School/Create/Wereldgroet/Wereldgroet/Wereldgroet.csproj",
+      "projectPath": "/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/Wereldgroet.csproj",
       "packagesPath": "/Users/finnelie/.nuget/packages/",
-      "outputPath": "/Users/finnelie/Desktop/School/Create/Wereldgroet/Wereldgroet/obj/",
+      "outputPath": "/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/finnelie/.nuget/NuGet/NuGet.Config"

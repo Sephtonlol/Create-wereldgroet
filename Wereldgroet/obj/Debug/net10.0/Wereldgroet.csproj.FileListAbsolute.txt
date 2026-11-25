@@ -1,0 +1,15 @@
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/bin/Debug/net10.0/Wereldgroet
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/bin/Debug/net10.0/Wereldgroet.deps.json
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/bin/Debug/net10.0/Wereldgroet.runtimeconfig.json
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/bin/Debug/net10.0/Wereldgroet.dll
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/bin/Debug/net10.0/Wereldgroet.pdb
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.AssemblyInfoInputs.cache
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.AssemblyInfo.cs
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.csproj.CoreCompileInputs.cache
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.sourcelink.json
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.dll
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/refint/Wereldgroet.dll
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.pdb
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/Wereldgroet.genruntimeconfig.cache
+/Users/finnelie/Desktop/School/Create/Code/Wereldgroet/obj/Debug/net10.0/ref/Wereldgroet.dll
