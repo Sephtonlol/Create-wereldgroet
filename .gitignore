@@ -1,0 +1,20 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# .NET generated files
+*.user
+*.suo
+*.cache
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings
+.vs/
+.idea/
+
+# macOS
+.DS_Store
