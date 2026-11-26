@@ -6,7 +6,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        DatabaseTest.TestConnection();
         LoginService loginService = new LoginService();
         DocentMenu docentMenu = new DocentMenu();
 
