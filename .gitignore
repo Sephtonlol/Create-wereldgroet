@@ -7,11 +7,6 @@
 *.suo
 *.cache
 
-# Local SQLite databases
-*.db
-*.sqlite
-*.sqlite3
-
 # IDE settings
 .vs/
 .idea/
